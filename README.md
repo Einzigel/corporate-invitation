@@ -1,2 +1,0 @@
-# corporate-invitation
-corporate-invitation
